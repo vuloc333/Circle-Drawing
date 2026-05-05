@@ -1,0 +1,14 @@
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.GeneratedMSBuildEditorConfig.editorconfig
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.AssemblyInfoInputs.cache
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.AssemblyInfo.cs
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.csproj.CoreCompileInputs.cache
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\bin\Debug\net8.0-windows\ArcDrawer.exe
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\bin\Debug\net8.0-windows\ArcDrawer.deps.json
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\bin\Debug\net8.0-windows\ArcDrawer.runtimeconfig.json
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\bin\Debug\net8.0-windows\ArcDrawer.dll
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\bin\Debug\net8.0-windows\ArcDrawer.pdb
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.dll
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\refint\ArcDrawer.dll
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.pdb
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ArcDrawer.genruntimeconfig.cache
+d:\VuThanhLoc\05. C# Learning\07. Circle draw\ArcDrawer\obj\Debug\net8.0-windows\ref\ArcDrawer.dll
